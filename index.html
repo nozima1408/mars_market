@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <title>Document</title>
+  </head>
+
+  <style>
+    .swiper {
+      width: 100%;
+      /* height: 350px; */
+      height: auto;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .swiper-wrapper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+
+  <body class="bg-[#262A34]">
+    <header
+      class="flex justify-between px-14 items-center max-[555px]:px-5 py-[22px] bg-[#1A1D24]"
+    >
+      <p class="text-[#FF0000] max-[550px]:text-2xl text-[32px] font-semibold">
+        Mars Market
+      </p>
+      <div class="flex gap-5">
+        <img
+          class="w-8 sm:w-10"
+          src="./images/image-removebg-preview (30) 1.png"
+          alt=""
+        />
+        <img class="w-8 sm:w-10" src="./images/image 1.png" alt="" />
+      </div>
+    </header>
+
+    <section class="pt-12">
+      <div class="px-12">
+        <div>
+          <input
+            id="srchInp"
+            autocomplete="off"
+            type="text"
+            placeholder="Search product..."
+            class="w-full max-w-[530px] py-[14px] pl-4 outline-none bg-[#1A1D24] rounded-md text-[#fff]"
+          />
+        </div>
+
+        <div class="swiper mySwiper max-[740px]:mt-1 mt-6">
+          <div class="swiper-wrapper" id="swiper"></div>
+        </div>
+      </div>
+
+      <div
+        id="products"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 m-10 px-5"
+      ></div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
